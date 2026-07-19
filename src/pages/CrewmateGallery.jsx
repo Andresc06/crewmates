@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router'
 import { supabase } from '../lib/supabaseClient'
 import { getCrewmateColor } from '../lib/crewmateColors'
+import crewmatesHero from '../assets/crewmates.webp'
 import './CrewmateGallery.css'
 
 function CrewmateGallery() {
@@ -33,7 +34,12 @@ function CrewmateGallery() {
 
   return (
     <div className="gallery-page">
+      <img src={crewmatesHero} alt="A group of colorful crewmates" className="gallery-hero" />
+
       <h1>Your Crewmate Gallery!</h1>
+      <p className="gallery-subtitle">
+        Every crewmate you've created is suited up and waiting for their next mission.
+      </p>
 
       {crewmates.length === 0 ? (
         <div className="empty-gallery">

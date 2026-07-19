@@ -7,24 +7,34 @@
 }
 
 .form-box {
-  background-color: #6b6b6b;
-  border-radius: 0.75rem;
+  background-color: #1c202c;
+  border: 2px solid #2a2f3d;
+  border-radius: 1rem;
   padding: 1.5rem 2rem;
   text-align: center;
 }
 
 .form-box h2 {
   margin-top: 0;
+  color: #2ee6d6;
 }
 
 .form-box input[type='text'],
 .form-box input[type='number'] {
-  background-color: #1a1a1a;
+  background-color: #0b0d16;
   color: #ffffff;
-  border: none;
-  border-radius: 0.25rem;
+  border: 2px solid #2a2f3d;
+  border-radius: 0.5rem;
   padding: 0.5rem;
   width: 100%;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.form-box input[type='text']:focus,
+.form-box input[type='number']:focus {
+  outline: none;
+  border-color: #2ee6d6;
 }
 
 .form-box label {

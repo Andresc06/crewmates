@@ -1,33 +1,48 @@
 .gallery-page {
-  padding: 3rem 4rem;
+  padding: 3rem 4rem 4rem;
   text-align: center;
+}
+
+.gallery-hero {
+  max-width: 480px;
+  width: 100%;
+  height: auto;
 }
 
 .gallery-page h1 {
   font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.gallery-subtitle {
+  color: #b9bdd1;
+  font-size: 1.05rem;
+  max-width: 40rem;
+  margin: 0 auto;
 }
 
 .empty-gallery {
-  margin-top: 3rem;
+  margin-top: 2.5rem;
 }
 
 .empty-gallery p {
-  font-weight: bold;
+  font-weight: 700;
   font-size: 1.1rem;
 }
 
 .crewmate-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 3rem;
+  gap: 2.5rem;
   margin-top: 3rem;
 }
 
 .crewmate-card {
-  background-color: #6b6b6b;
-  border-radius: 0.75rem;
+  background-color: #1c202c;
+  border: 2px solid #2a2f3d;
+  border-radius: 1rem;
   padding: 2rem;
-  box-shadow: 0 0 2rem 0.25rem var(--crewmate-glow);
+  box-shadow: 0 0 1.75rem 0.15rem var(--crewmate-glow);
 }
 
 .crewmate-card-link {
@@ -37,21 +52,36 @@
 }
 
 .crewmate-icon {
-  width: 90px;
-  height: 110px;
+  width: 80px;
+  height: 100px;
   margin: 0 auto 1.5rem;
-  border: 4px solid #1a1a1a;
+  background-color: var(--crewmate-glow);
+  border: 4px solid #0b0d16;
   border-radius: 50% 50% 40% 40% / 55% 55% 45% 45%;
+  position: relative;
+}
+
+.crewmate-icon::after {
+  content: '';
+  position: absolute;
+  top: 22%;
+  left: 55%;
+  width: 55%;
+  height: 32%;
+  background-color: #9fe3ef;
+  border: 3px solid #0b0d16;
+  border-radius: 50%;
 }
 
 .crewmate-card p {
-  font-weight: bold;
+  font-weight: 700;
   margin: 0.5rem 0;
+  color: #d7d9e6;
 }
 
 .crewmate-card span {
-  background-color: #d9d9d9;
-  color: #1a1a1a;
+  background-color: #0b0d16;
+  color: #ffffff;
   padding: 0.15rem 0.6rem;
   border-radius: 0.4rem;
 }

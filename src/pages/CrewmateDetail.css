@@ -4,10 +4,16 @@
 }
 
 .detail-page p {
-  font-weight: bold;
+  font-weight: 700;
   font-size: 1.1rem;
+  color: #d7d9e6;
+}
+
+.detail-page h2 {
+  color: #2ee6d6;
 }
 
 .speed-comment {
   margin-top: 2.5rem;
+  color: #b9bdd1;
 }

@@ -9,6 +9,10 @@ const navLinks = [
 function Sidebar() {
   return (
     <nav className="sidebar">
+      <div className="sidebar-title">
+        <span className="sidebar-title-emoji">🚀</span>
+        <span>Crewmates</span>
+      </div>
       <ul className="sidebar-links">
         {navLinks.map((link) => (
           <li key={link.to}>

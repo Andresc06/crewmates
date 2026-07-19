@@ -4,7 +4,8 @@
 }
 
 .current-info {
-  font-weight: bold;
+  font-weight: 700;
+  color: #b9bdd1;
 }
 
 .edit-actions {
@@ -15,29 +16,41 @@
 }
 
 .update-button {
-  background-color: #1a1a1a;
-  color: #ffffff;
-  border: none;
-  padding: 0.75rem 1.5rem;
-  border-radius: 0.5rem;
+  background-color: #2ee6d6;
+  color: #0b0d16;
+  border: 2px solid #ffffff20;
+  padding: 0.75rem 1.75rem;
+  border-radius: 999px;
+  font-family: 'Fredoka', system-ui, sans-serif;
+  font-weight: 600;
   font-size: 1rem;
   cursor: pointer;
+  box-shadow: 0 3px 0 #1c9c92;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
 }
 
 .update-button:hover {
-  background-color: #2a2a2a;
+  background-color: #4ff0e2;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 0 #1c9c92;
 }
 
 .delete-button {
-  background-color: #6b1616;
+  background-color: #d92d2d;
   color: #ffffff;
-  border: none;
-  padding: 0.75rem 1.5rem;
-  border-radius: 0.5rem;
+  border: 2px solid #ffffff20;
+  padding: 0.75rem 1.75rem;
+  border-radius: 999px;
+  font-family: 'Fredoka', system-ui, sans-serif;
+  font-weight: 600;
   font-size: 1rem;
   cursor: pointer;
+  box-shadow: 0 3px 0 #8f1c1c;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
 }
 
 .delete-button:hover {
-  background-color: #8c1d1d;
+  background-color: #ea3d3d;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 0 #8f1c1c;
 }
