@@ -53,16 +53,18 @@ function CrewmateGallery() {
                 className="crewmate-card"
                 style={{ '--crewmate-glow': color ? color.hex : '#ffffff' }}
               >
-                <div className="crewmate-icon" />
-                <p>
-                  Name of Crewmate: <span>{crewmate.name}</span>
-                </p>
-                <p>
-                  Speed of Crewmate: <span>{crewmate.speed} mph</span>
-                </p>
-                <p>
-                  Color of Crewmate: <span>{crewmate.color}</span>
-                </p>
+                <Link to={`/crewmate/${crewmate.id}`} className="crewmate-card-link">
+                  <div className="crewmate-icon" />
+                  <p>
+                    Name of Crewmate: <span>{crewmate.name}</span>
+                  </p>
+                  <p>
+                    Speed of Crewmate: <span>{crewmate.speed} mph</span>
+                  </p>
+                  <p>
+                    Color of Crewmate: <span>{crewmate.color}</span>
+                  </p>
+                </Link>
                 <Link to={`/crewmate/${crewmate.id}/edit`} className="button-link">
                   Edit Crewmate
                 </Link>

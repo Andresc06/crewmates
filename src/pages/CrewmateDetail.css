@@ -1,0 +1,13 @@
+.detail-page {
+  padding: 3rem 4rem;
+  text-align: center;
+}
+
+.detail-page p {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.speed-comment {
+  margin-top: 2.5rem;
+}
