@@ -13,6 +13,12 @@
   color: #2ee6d6;
 }
 
+.detail-page p.category-description {
+  font-weight: 400;
+  font-size: 0.95rem;
+  color: #b9bdd1;
+}
+
 .speed-comment {
   margin-top: 2.5rem;
   color: #b9bdd1;

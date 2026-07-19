@@ -42,3 +42,9 @@
   text-align: left;
   margin: 0.4rem 0;
 }
+
+.category-hint {
+  margin: 0.75rem 0 0;
+  font-size: 0.85rem;
+  color: #b9bdd1;
+}

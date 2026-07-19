@@ -78,6 +78,9 @@ function CrewmateGallery() {
                   <Link to={`/crewmate/${crewmate.id}`} className="crewmate-card-link">
                     <div className="crewmate-icon" />
                     <p>
+                      Category: <span>{crewmate.category}</span>
+                    </p>
+                    <p>
                       Name of Crewmate: <span>{crewmate.name}</span>
                     </p>
                     <p>
