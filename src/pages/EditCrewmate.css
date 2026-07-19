@@ -1,0 +1,29 @@
+.edit-page {
+  padding: 3rem 4rem;
+  text-align: center;
+}
+
+.current-info {
+  font-weight: bold;
+}
+
+.edit-actions {
+  margin-top: 2.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.update-button {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.update-button:hover {
+  background-color: #2a2a2a;
+}
