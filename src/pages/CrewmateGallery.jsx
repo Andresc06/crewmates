@@ -3,6 +3,8 @@ import { Link } from 'react-router'
 import { supabase } from '../lib/supabaseClient'
 import { getCrewmateColor } from '../lib/crewmateColors'
 import { getCrewSuccess } from '../lib/crewSuccess'
+import { getCrewStats } from '../lib/crewStats'
+import CrewStatsPanel from '../components/CrewStatsPanel'
 import crewmatesHero from '../assets/crewmates.webp'
 import './CrewmateGallery.css'
 
@@ -34,6 +36,7 @@ function CrewmateGallery() {
   }
 
   const crewSuccess = getCrewSuccess(crewmates)
+  const crewStats = getCrewStats(crewmates)
 
   return (
     <div className="gallery-page">
@@ -64,6 +67,8 @@ function CrewmateGallery() {
               </p>
             </div>
           </div>
+
+          <CrewStatsPanel stats={crewStats} />
 
           <div className={`crewmate-grid tier-${crewSuccess.tier}`}>
             {crewmates.map((crewmate) => {

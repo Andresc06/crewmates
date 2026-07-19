@@ -1,0 +1,70 @@
+.crew-stats {
+  max-width: 40rem;
+  margin: 2rem auto 0;
+  padding: 1.5rem 1.75rem;
+  background-color: #1c202c;
+  border: 2px solid #2a2f3d;
+  border-radius: 1rem;
+  text-align: left;
+}
+
+.crew-stats h2 {
+  margin: 0 0 1rem;
+  color: #2ee6d6;
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+.crew-stats-columns {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.stats-column {
+  flex: 1;
+  min-width: 220px;
+}
+
+.stats-column h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  color: #d7d9e6;
+}
+
+.stats-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.6rem;
+}
+
+.stats-label {
+  width: 70px;
+  flex-shrink: 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #d7d9e6;
+}
+
+.stats-bar-track {
+  flex: 1;
+  height: 0.6rem;
+  background-color: #0b0d16;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.stats-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.2s ease;
+}
+
+.stats-value {
+  width: 70px;
+  flex-shrink: 0;
+  text-align: right;
+  font-size: 0.8rem;
+  color: #b9bdd1;
+}
