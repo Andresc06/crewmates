@@ -1,11 +1,12 @@
 import { useEffect, useState } from 'react'
-import { useParams } from 'react-router'
+import { useNavigate, useParams } from 'react-router'
 import { supabase } from '../lib/supabaseClient'
 import CrewmateForm from '../components/CrewmateForm'
 import './EditCrewmate.css'
 
 function EditCrewmate() {
   const { id } = useParams()
+  const navigate = useNavigate()
   const [savedCrewmate, setSavedCrewmate] = useState(null)
   const [name, setName] = useState('')
   const [speed, setSpeed] = useState('')
@@ -55,6 +56,17 @@ function EditCrewmate() {
     setSavedCrewmate(data)
   }
 
+  async function handleDelete() {
+    const { error } = await supabase.from('crewmates').delete().eq('id', id)
+
+    if (error) {
+      console.error('Error deleting crewmate:', error)
+      return
+    }
+
+    navigate('/')
+  }
+
   if (loading) {
     return null
   }
@@ -88,6 +100,9 @@ function EditCrewmate() {
       <div className="edit-actions">
         <button className="update-button" onClick={handleUpdate}>
           Update Crewmate
+        </button>
+        <button className="delete-button" onClick={handleDelete}>
+          Delete Crewmate
         </button>
       </div>
     </div>
