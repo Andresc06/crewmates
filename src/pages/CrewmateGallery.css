@@ -1,0 +1,65 @@
+.gallery-page {
+  padding: 3rem 4rem;
+  text-align: center;
+}
+
+.gallery-page h1 {
+  font-size: 2.5rem;
+}
+
+.empty-gallery {
+  margin-top: 3rem;
+}
+
+.empty-gallery p {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.button-link {
+  display: inline-block;
+  margin-top: 1.5rem;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+}
+
+.button-link:hover {
+  background-color: #2a2a2a;
+}
+
+.crewmate-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 3rem;
+  margin-top: 3rem;
+}
+
+.crewmate-card {
+  background-color: #6b6b6b;
+  border-radius: 0.75rem;
+  padding: 2rem;
+  box-shadow: 0 0 2rem 0.25rem var(--crewmate-glow);
+}
+
+.crewmate-icon {
+  width: 90px;
+  height: 110px;
+  margin: 0 auto 1.5rem;
+  border: 4px solid #1a1a1a;
+  border-radius: 50% 50% 40% 40% / 55% 55% 45% 45%;
+}
+
+.crewmate-card p {
+  font-weight: bold;
+  margin: 0.5rem 0;
+}
+
+.crewmate-card span {
+  background-color: #d9d9d9;
+  color: #1a1a1a;
+  padding: 0.15rem 0.6rem;
+  border-radius: 0.4rem;
+}

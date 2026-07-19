@@ -1,15 +1,18 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
+import { Routes, Route } from 'react-router'
+import Sidebar from './components/Sidebar'
+import CrewmateGallery from './pages/CrewmateGallery'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-    </>
+    <div className="app-layout">
+      <Sidebar />
+      <main className="app-content">
+        <Routes>
+          <Route path="/" element={<CrewmateGallery />} />
+        </Routes>
+      </main>
+    </div>
   )
 }
 
