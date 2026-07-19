@@ -30,11 +30,116 @@
   font-size: 1.1rem;
 }
 
+.crew-success-banner {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  max-width: 40rem;
+  margin: 2.5rem auto 0;
+  padding: 1.25rem 1.75rem;
+  background-color: #1c202c;
+  border: 2px solid #2a2f3d;
+  border-radius: 1rem;
+  text-align: left;
+}
+
+.crew-success-emoji {
+  font-size: 2.25rem;
+  line-height: 1;
+}
+
+.crew-success-label {
+  font-family: 'Fredoka', system-ui, sans-serif;
+  font-size: 1.15rem;
+  margin: 0 0 0.25rem;
+}
+
+.crew-success-detail {
+  margin: 0;
+  color: #b9bdd1;
+  font-size: 0.95rem;
+}
+
+.crew-success-banner.tier-rookie {
+  border-color: #6b6f7e;
+}
+
+.crew-success-banner.tier-rookie .crew-success-label {
+  color: #b7bbc9;
+}
+
+.crew-success-banner.tier-capable {
+  border-color: #2ee6d6;
+}
+
+.crew-success-banner.tier-capable .crew-success-label {
+  color: #2ee6d6;
+}
+
+.crew-success-banner.tier-elite {
+  border-color: #f5c542;
+}
+
+.crew-success-banner.tier-elite .crew-success-label {
+  color: #f5c542;
+}
+
+.crew-success-banner.tier-legendary {
+  border-color: transparent;
+  background-image: linear-gradient(#1c202c, #1c202c),
+    linear-gradient(90deg, #d92d2d, #f5c542, #2ee6d6, #6b2fbb, #d92d2d);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  background-size: 100%, 300% 100%;
+  animation: legendary-shimmer 6s linear infinite;
+}
+
+.crew-success-banner.tier-legendary .crew-success-label {
+  color: #f5c542;
+}
+
 .crewmate-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: 2.5rem;
-  margin-top: 3rem;
+  margin-top: 2rem;
+  padding: 2rem;
+  border-radius: 1.25rem;
+  border: 2px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.crewmate-grid.tier-rookie {
+  border-color: #2a2f3d;
+}
+
+.crewmate-grid.tier-capable {
+  border-color: #2ee6d680;
+  box-shadow: 0 0 2rem rgba(46, 230, 214, 0.08);
+}
+
+.crewmate-grid.tier-elite {
+  border-color: #f5c54290;
+  box-shadow: 0 0 2.5rem rgba(245, 197, 66, 0.12);
+}
+
+.crewmate-grid.tier-legendary {
+  border-color: transparent;
+  background-image: linear-gradient(#0b0d16, #0b0d16),
+    linear-gradient(90deg, #d92d2d, #f5c542, #2ee6d6, #6b2fbb, #d92d2d);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  background-size: 100%, 300% 100%;
+  animation: legendary-shimmer 6s linear infinite;
+}
+
+@keyframes legendary-shimmer {
+  0% {
+    background-position: 0% 0%, 0% 0%;
+  }
+  100% {
+    background-position: 0% 0%, 300% 0%;
+  }
 }
 
 .crewmate-card {
